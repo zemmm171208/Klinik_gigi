@@ -1,8 +1,4 @@
-nama kelompok :
-Akilah isnaini
-Muhammad Carel Azzami
-Talita Azaria
-
+[README (1).md](https://github.com/user-attachments/files/27463224/README.1.md)
 # ⚙️ Database Trigger Documentation - Klinik Gigi
 
 Dokumentasi ini berisi daftar trigger yang digunakan dalam **Sistem Informasi Pelayanan Klinik Gigi** untuk menjaga konsistensi data dan otomatisasi pencatatan waktu (timestamp).
@@ -15,6 +11,8 @@ Dokumentasi ini berisi daftar trigger yang digunakan dalam **Sistem Informasi Pe
 * **Talita Azaria** – Database Administrator (Data Architecture & Management)
 
 ---
+## ERD
+<img width="1193" height="683" alt="erd" src="https://github.com/user-attachments/assets/6ca74f9c-1ea1-4cfa-b740-26ed7c8e4c12" />
 
 ## 📅 1. Auto Isi Tanggal Daftar
 
